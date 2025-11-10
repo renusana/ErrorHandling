@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    background-color: antiquewhite;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+button {
+    padding: 10px;
+    background-color: rgb(167, 132, 180);
+    font-weight: 900;
+    color: white;
+}
+
+#result {
+    text-align: center;
+    margin-top: 50px;
+}
